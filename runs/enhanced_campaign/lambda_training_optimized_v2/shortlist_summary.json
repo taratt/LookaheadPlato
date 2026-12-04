@@ -1,0 +1,284 @@
+{
+  "plato_l1/10": {
+    "success_rate": {
+      "individual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_std": 0.0,
+      "standard_error": 0.0
+    },
+    "collisions": {
+      "individual": [
+        30,
+        27,
+        30
+      ],
+      "mean": 29.0,
+      "sample_std": 1.7320508075688772,
+      "standard_error": 1.0
+    },
+    "mean_on_policy_imitation_l2": {
+      "individual": [
+        0.962286154313605,
+        0.8567136014434358,
+        0.8800805997532263
+      ],
+      "mean": 0.8996934518367556,
+      "sample_std": 0.055451681264132746,
+      "standard_error": 0.03201504310486437
+    },
+    "median_student_inference_ms": {
+      "individual": [
+        0.4520472139120102,
+        0.3715977072715759,
+        0.380165409296751
+      ],
+      "mean": 0.4012701101601124,
+      "sample_std": 0.04418242952318595,
+      "standard_error": 0.025508737578663076
+    },
+    "actual_labels": [
+      1000,
+      1043,
+      1011
+    ]
+  },
+  "plato_l1/100": {
+    "success_rate": {
+      "individual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_std": 0.0,
+      "standard_error": 0.0
+    },
+    "collisions": {
+      "individual": [
+        30,
+        27,
+        30
+      ],
+      "mean": 29.0,
+      "sample_std": 1.7320508075688772,
+      "standard_error": 1.0
+    },
+    "mean_on_policy_imitation_l2": {
+      "individual": [
+        0.962286154313605,
+        0.8567136014434358,
+        0.8800805997532263
+      ],
+      "mean": 0.8996934518367556,
+      "sample_std": 0.055451681264132746,
+      "standard_error": 0.03201504310486437
+    },
+    "median_student_inference_ms": {
+      "individual": [
+        0.3803446888923645,
+        0.38863904774188995,
+        0.3926805220544338
+      ],
+      "mean": 0.3872214195628961,
+      "sample_std": 0.006288914627422635,
+      "standard_error": 0.0036309065530530336
+    },
+    "actual_labels": [
+      1000,
+      1043,
+      1011
+    ]
+  },
+  "lookahead_l5/10": {
+    "success_rate": {
+      "individual": [
+        0.0,
+        0.0,
+        0.3333333333333333
+      ],
+      "mean": 0.1111111111111111,
+      "sample_std": 0.19245008972987526,
+      "standard_error": 0.11111111111111112
+    },
+    "collisions": {
+      "individual": [
+        30,
+        27,
+        20
+      ],
+      "mean": 25.666666666666668,
+      "sample_std": 5.131601439446884,
+      "standard_error": 2.96273147243853
+    },
+    "mean_on_policy_imitation_l2": {
+      "individual": [
+        0.962286154313605,
+        0.8567136014434358,
+        0.7973778585792851
+      ],
+      "mean": 0.872125871445442,
+      "sample_std": 0.08352748080997373,
+      "standard_error": 0.04822461353036964
+    },
+    "median_student_inference_ms": {
+      "individual": [
+        0.3912937827408314,
+        0.3845579922199249,
+        0.4260553978383541
+      ],
+      "mean": 0.4006357242663701,
+      "sample_std": 0.022270217149032216,
+      "standard_error": 0.012857715865905171
+    },
+    "actual_labels": [
+      1000,
+      1043,
+      1040
+    ]
+  },
+  "lookahead_l5/30": {
+    "success_rate": {
+      "individual": [
+        0.0,
+        0.03333333333333333,
+        0.3333333333333333
+      ],
+      "mean": 0.12222222222222222,
+      "sample_std": 0.1835856849095367,
+      "standard_error": 0.10599324460188284
+    },
+    "collisions": {
+      "individual": [
+        30,
+        29,
+        20
+      ],
+      "mean": 26.333333333333332,
+      "sample_std": 5.507570547286102,
+      "standard_error": 3.1797973380564857
+    },
+    "mean_on_policy_imitation_l2": {
+      "individual": [
+        0.953263874718863,
+        0.8633130127415816,
+        0.7973778585792851
+      ],
+      "mean": 0.8713182486799099,
+      "sample_std": 0.07825072113909501,
+      "standard_error": 0.04517807491393885
+    },
+    "median_student_inference_ms": {
+      "individual": [
+        0.42626913636922836,
+        0.4212958738207817,
+        0.4292861558496952
+      ],
+      "mean": 0.4256170553465684,
+      "sample_std": 0.004034855508005141,
+      "standard_error": 0.0023295249136880123
+    },
+    "actual_labels": [
+      1017,
+      1004,
+      1040
+    ]
+  },
+  "lookahead_l5/100": {
+    "success_rate": {
+      "individual": [
+        0.0,
+        0.03333333333333333,
+        0.3333333333333333
+      ],
+      "mean": 0.12222222222222222,
+      "sample_std": 0.1835856849095367,
+      "standard_error": 0.10599324460188284
+    },
+    "collisions": {
+      "individual": [
+        30,
+        29,
+        20
+      ],
+      "mean": 26.333333333333332,
+      "sample_std": 5.507570547286102,
+      "standard_error": 3.1797973380564857
+    },
+    "mean_on_policy_imitation_l2": {
+      "individual": [
+        0.953263874718863,
+        0.8633130127415816,
+        0.7973778585792851
+      ],
+      "mean": 0.8713182486799099,
+      "sample_std": 0.07825072113909501,
+      "standard_error": 0.04517807491393885
+    },
+    "median_student_inference_ms": {
+      "individual": [
+        0.3380686976015568,
+        0.3552301786839962,
+        0.359351746737957
+      ],
+      "mean": 0.35088354100783664,
+      "sample_std": 0.011287691945276667,
+      "standard_error": 0.006516951983135054
+    },
+    "actual_labels": [
+      1017,
+      1004,
+      1040
+    ]
+  },
+  "lookahead_l5/300": {
+    "success_rate": {
+      "individual": [
+        0.0,
+        0.03333333333333333,
+        0.3333333333333333
+      ],
+      "mean": 0.12222222222222222,
+      "sample_std": 0.1835856849095367,
+      "standard_error": 0.10599324460188284
+    },
+    "collisions": {
+      "individual": [
+        30,
+        29,
+        20
+      ],
+      "mean": 26.333333333333332,
+      "sample_std": 5.507570547286102,
+      "standard_error": 3.1797973380564857
+    },
+    "mean_on_policy_imitation_l2": {
+      "individual": [
+        0.953263874718863,
+        0.8633130127415816,
+        0.7973778585792851
+      ],
+      "mean": 0.8713182486799099,
+      "sample_std": 0.07825072113909501,
+      "standard_error": 0.04517807491393885
+    },
+    "median_student_inference_ms": {
+      "individual": [
+        0.3459528088569641,
+        0.34707970917224884,
+        0.35099126398563385
+      ],
+      "mean": 0.3480079273382823,
+      "sample_std": 0.002644371237878759,
+      "standard_error": 0.0015267284460266056
+    },
+    "actual_labels": [
+      1017,
+      1004,
+      1040
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[project]
+name = "lookahead-plato"
+version = "0.1.0"
+description = "JAX planar-quadrotor benchmark for Lookahead PLATO"
+requires-python = ">=3.11"
+dependencies = [
+    "jax[cuda12]>=0.5.3",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

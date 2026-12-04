@@ -1,0 +1,45 @@
+{
+  "expert": {
+    "collision_weight": 20000.0,
+    "control_weight": 0.03,
+    "goal_weight": 6.0,
+    "horizon": 40,
+    "noise_std": 0.32,
+    "obstacle_margin": 0.12,
+    "obstacle_weight": 500.0,
+    "optimization_iterations": 1,
+    "pitch_weight": 1.5,
+    "samples": 512,
+    "temperature": 3.0,
+    "terminal_goal_weight": 120.0,
+    "velocity_weight": 1.5
+  },
+  "lambdas": {
+    "lookahead_l5": 100.0,
+    "plato_l1": 10.0
+  },
+  "methods": [
+    "lookahead_l5"
+  ],
+  "predicted_range_noise_std": 0.05,
+  "requested_budgets": [
+    1000,
+    5000,
+    10000
+  ],
+  "revision": "unavailable",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "student_training": {
+    "batch_size": 128,
+    "epochs": 10,
+    "learning_rate": 0.001
+  },
+  "student_variant": "enhanced",
+  "teacher_stochasticity": "unchanged independent unadapted labeler PRNG and warm start",
+  "train_manifest_sha256": "f41623f7482d3e4633437b1d27fe76c5b1f89b0ffbce6e5c3da10135bca04867",
+  "validation_manifest_sha256": "dc334a4c362c68de9bebfa6d951152a486ebe3099d78e3e94e4ef21f23fe096a"
+}

@@ -1,0 +1,35 @@
+{
+  "budgets": [
+    5000,
+    10000
+  ],
+  "campaign": "runs/scaled_campaign/main",
+  "methods": [
+    "bc",
+    "dagger"
+  ],
+  "no_data_collection": true,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "training": {
+    "batch_size": 128,
+    "early_stopping_patience": 25,
+    "gradient_clip_norm": 1.0,
+    "learning_rate": 0.001,
+    "max_epochs": 200,
+    "minimum_learning_rate": 1e-05,
+    "plateau_factor": 0.5,
+    "plateau_patience": 10,
+    "weight_decay": 0.0001
+  },
+  "validation_manifest_sha256": "dc334a4c362c68de9bebfa6d951152a486ebe3099d78e3e94e4ef21f23fe096a",
+  "variants": [
+    "enhanced_baseline",
+    "larger_mlp",
+    "huber_delta_0_2",
+    "observation_history"
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "teacher_aggregate": {
+    "plato_l1": {
+      "0.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.06124446739753087,
+            0.057790476083755496,
+            0.0447223961353302
+          ],
+          "mean": 0.05458577987220553,
+          "sample_std": 0.008714772977797608,
+          "standard_error": 0.005031476524657926
+        },
+        "mean_task_cost": {
+          "individual": [
+            847.3841160095543,
+            808.9556608382645,
+            809.1122291554217
+          ],
+          "mean": 821.8173353344135,
+          "sample_std": 22.141619949261823,
+          "standard_error": 12.783470238000703
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            6.213775835931301,
+            6.32042158395052,
+            6.302893161773682
+          ],
+          "mean": 6.279030193885167,
+          "sample_std": 0.05718749705994181,
+          "standard_error": 0.03301721682183834
+        }
+      },
+      "10.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.07190764943758647,
+            0.0583012859026591,
+            0.0626031498114268
+          ],
+          "mean": 0.06427069505055745,
+          "sample_std": 0.006954769047535713,
+          "standard_error": 0.004015337781746421
+        },
+        "mean_task_cost": {
+          "individual": [
+            815.2440654646028,
+            856.9473010259746,
+            828.9649155176381
+          ],
+          "mean": 833.7187606694051,
+          "sample_std": 21.2541583429467,
+          "standard_error": 12.271094040699207
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.5603131993079874,
+            0.5378659869481421,
+            0.5519869575455573
+          ],
+          "mean": 0.550055381267229,
+          "sample_std": 0.011347580176903268,
+          "standard_error": 0.006551528469785963
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            6.341420114040375,
+            6.3513219356536865,
+            6.37854402884841
+          ],
+          "mean": 6.357095359514157,
+          "sample_std": 0.01922356834651271,
+          "standard_error": 0.011098732359644283
+        }
+      },
+      "30.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.05359396735827128,
+            0.04170607129732768,
+            0.05639118154843648
+          ],
+          "mean": 0.050563740068011814,
+          "sample_std": 0.0077974241801238514,
+          "standard_error": 0.0045018449493802026
+        },
+        "mean_task_cost": {
+          "individual": [
+            846.4106739151233,
+            838.7693162172496,
+            860.8330096317204
+          ],
+          "mean": 848.6709999213645,
+          "sample_std": 11.204170964993699,
+          "standard_error": 6.468731122685702
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.5119324242916247,
+            0.49864870168941966,
+            0.49174764798696396
+          ],
+          "mean": 0.5007762579893361,
+          "sample_std": 0.01025919930960909,
+          "standard_error": 0.0059231514830728315
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            6.295293569564819,
+            6.371483206748962,
+            6.364323198795319
+          ],
+          "mean": 6.3436999917030334,
+          "sample_std": 0.04207377694765826,
+          "standard_error": 0.024291306446554767
+        }
+      },
+      "100.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.07076974014441172,
+            0.056987033287684126,
+            0.07606845845778783
+          ],
+          "mean": 0.06794174396329455,
+          "sample_std": 0.009850044082686976,
+          "standard_error": 0.0056869256026690065
+        },
+        "mean_task_cost": {
+          "individual": [
+            865.6610891525112,
+            829.4183208239524,
+            868.8105788047792
+          ],
+          "mean": 854.6299962604143,
+          "sample_std": 21.89066593328208,
+          "standard_error": 12.63858186932058
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.3899512416083123,
+            0.39097622214338246,
+            0.389696525442511
+          ],
+          "mean": 0.3902079963980685,
+          "sample_std": 0.0006773833317276315,
+          "standard_error": 0.00039108744891751365
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            6.314638536423445,
+            6.3336314633488655,
+            6.365479901432991
+          ],
+          "mean": 6.337916633735101,
+          "sample_std": 0.025690136491225143,
+          "standard_error": 0.014832207218727064
+        }
+      },
+      "300.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.0685762549440066,
+            0.04202868491411209,
+            0.0597443421681722
+          ],
+          "mean": 0.05678309400876363,
+          "sample_std": 0.013519249669239739,
+          "standard_error": 0.007805342435777323
+        },
+        "mean_task_cost": {
+          "individual": [
+            870.882406563446,
+            888.4840832115786,
+            870.5782855500904
+          ],
+          "mean": 876.648258441705,
+          "sample_std": 10.25125277149367,
+          "standard_error": 5.918563547152768
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.2711015810798687,
+            0.2856450089706881,
+            0.2735404533369698
+          ],
+          "mean": 0.27676234779584225,
+          "sample_std": 0.007788663340519383,
+          "standard_error": 0.004496786876276236
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            6.295070983469486,
+            6.337415426969528,
+            6.393046118319035
+          ],
+          "mean": 6.341844176252683,
+          "sample_std": 0.0491374818988171,
+          "standard_error": 0.02836953840158242
+        }
+      }
+    },
+    "lookahead_l5": {
+      "0.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.06124446739753087,
+            0.057790476083755496,
+            0.0447223961353302
+          ],
+          "mean": 0.05458577987220553,
+          "sample_std": 0.008714772977797608,
+          "standard_error": 0.005031476524657926
+        },
+        "mean_task_cost": {
+          "individual": [
+            847.3841160095543,
+            808.9556608382645,
+            809.1122291554217
+          ],
+          "mean": 821.8173353344135,
+          "sample_std": 22.141619949261823,
+          "standard_error": 12.783470238000703
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            6.254503503441811,
+            6.306161638349295,
+            6.305213086307049
+          ],
+          "mean": 6.288626076032718,
+          "sample_std": 0.02955482038366198,
+          "standard_error": 0.017063483504358285
+        }
+      },
+      "10.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.05746474862098694,
+            0.06692484815915425,
+            0.05666384895642598
+          ],
+          "mean": 0.06035114857885573,
+          "sample_std": 0.005707057446459275,
+          "standard_error": 0.0032949711529939208
+        },
+        "mean_task_cost": {
+          "individual": [
+            846.1406230888782,
+            803.618254851083,
+            855.860969259557
+          ],
+          "mean": 835.2066157331727,
+          "sample_std": 27.784702442752774,
+          "standard_error": 16.041505434676967
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.5704647132402169,
+            0.5651220867638784,
+            0.5525420177856957
+          ],
+          "mean": 0.5627096059299304,
+          "sample_std": 0.009201673810753336,
+          "standard_error": 0.005312588851633568
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            7.943760138005018,
+            7.984679192304611,
+            7.944013923406601
+          ],
+          "mean": 7.95748441790541,
+          "sample_std": 0.02355170732081001,
+          "standard_error": 0.013597584561544938
+        }
+      },
+      "30.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.06168541709582011,
+            0.05883190433184306,
+            0.06670051415761312
+          ],
+          "mean": 0.06240594519509209,
+          "sample_std": 0.0039834816058231855,
+          "standard_error": 0.002299864177433939
+        },
+        "mean_task_cost": {
+          "individual": [
+            862.8410598564476,
+            801.2139167718968,
+            883.1704512415741
+          ],
+          "mean": 849.0751426233061,
+          "sample_std": 42.677204026530674,
+          "standard_error": 24.639695232978067
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.5458796387945161,
+            0.5415191154004457,
+            0.530889045756252
+          ],
+          "mean": 0.5394292666504046,
+          "sample_std": 0.007710711430098361,
+          "standard_error": 0.004451781319810813
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            7.964335381984711,
+            7.856632117182016,
+            7.913829758763313
+          ],
+          "mean": 7.91159908597668,
+          "sample_std": 0.05388627133232168,
+          "standard_error": 0.031111253259341137
+        }
+      },
+      "100.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.06513956586519877,
+            0.048263029257456465,
+            0.060480552911758426
+          ],
+          "mean": 0.05796104934480456,
+          "sample_std": 0.008715807228021767,
+          "standard_error": 0.005032073649303253
+        },
+        "mean_task_cost": {
+          "individual": [
+            892.0645302899451,
+            859.0483641052582,
+            880.316868423924
+          ],
+          "mean": 877.1432542730423,
+          "sample_std": 16.735312290713974,
+          "standard_error": 9.662137056016165
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.4538036122005631,
+            0.46731920257200105,
+            0.45957078638157434
+          ],
+          "mean": 0.4602312003847128,
+          "sample_std": 0.006781954420650632,
+          "standard_error": 0.003915563210394415
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            7.904331665486097,
+            7.906490471214056,
+            7.916993461549282
+          ],
+          "mean": 7.909271866083145,
+          "sample_std": 0.00677365395851948,
+          "standard_error": 0.003910770936348596
+        }
+      },
+      "300.0": {
+        "success_rate": {
+          "individual": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "collisions": {
+          "individual": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "standard_error": 0.0
+        },
+        "mean_minimum_clearance": {
+          "individual": [
+            0.06035966674486796,
+            0.055510469774405165,
+            0.07490905473629633
+          ],
+          "mean": 0.06359306375185649,
+          "sample_std": 0.010095415632084164,
+          "standard_error": 0.005828590932764948
+        },
+        "mean_task_cost": {
+          "individual": [
+            862.624722115919,
+            903.9427518485821,
+            913.0600985468628
+          ],
+          "mean": 893.2091908371212,
+          "sample_std": 26.876361322225435,
+          "standard_error": 15.517074444224502
+        },
+        "mean_agreement_mse": {
+          "individual": [
+            0.3759053062181261,
+            0.3802335995273821,
+            0.3603496265723483
+          ],
+          "mean": 0.3721628441059522,
+          "sample_std": 0.010456940858344853,
+          "standard_error": 0.006037317619465398
+        },
+        "median_teacher_planning_ms": {
+          "individual": [
+            7.894192822277546,
+            7.912205532193184,
+            7.981119677424431
+          ],
+          "mean": 7.929172677298387,
+          "sample_std": 0.04588008877713336,
+          "standard_error": 0.026488881605921874
+        }
+      }
+    }
+  },
+  "ranking": {
+    "plato_l1": [
+      100.0,
+      10.0,
+      300.0,
+      0.0,
+      30.0
+    ],
+    "lookahead_l5": [
+      300.0,
+      30.0,
+      10.0,
+      100.0,
+      0.0
+    ]
+  },
+  "shortlist": {
+    "plato_l1": [
+      100.0,
+      10.0
+    ],
+    "lookahead_l5": [
+      300.0,
+      30.0
+    ]
+  },
+  "matched_lambdas": [
+    10.0,
+    100.0
+  ],
+  "selection_rule": "maximize success; minimize collisions; maximize clearance; minimize base task cost"
+}

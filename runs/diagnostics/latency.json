@@ -1,0 +1,6 @@
+{
+  "latency": {
+    "median_student_inference_us": 162.3295247554779,
+    "p95_student_inference_us": 179.74311485886574
+  }
+}
