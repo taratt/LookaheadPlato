@@ -1,0 +1,10 @@
+{
+  "arm": "lookahead_l5",
+  "budgets": [
+    1000,
+    5000,
+    10000
+  ],
+  "runtime_seconds": 2227.8300515357405,
+  "seed": 42
+}

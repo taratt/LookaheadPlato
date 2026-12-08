@@ -1,0 +1,17 @@
+{
+  "actual_labels": 1038,
+  "collection": {
+    "agreement_steps": 0,
+    "collisions_per_1000_steps": 0.0,
+    "executed_steps": 1038,
+    "labels": 1038,
+    "lambda_agree": 0.0,
+    "median_execution_controller_ms": 3.81330493837595,
+    "median_label_ms": 3.81330493837595,
+    "predicted_range_noise_std": 0.0,
+    "training_collisions": 0
+  },
+  "labeler_stream_seed": 43000001,
+  "seed": 43,
+  "sha256": "21594640a0c9c7156616b797938c7c7076d9eb2ce8d045fa448f1b0dee3e0452"
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "no_agreement",
+  "budgets": [
+    1000,
+    5000,
+    10000
+  ],
+  "runtime_seconds": 1896.8889163117856,
+  "seed": 42
+}

@@ -1,0 +1,16 @@
+Runtime and repository lookup executed 2026-12-08 (no training and no test-manifest access):
+OS: Linux-6.17.0-35-generic-x86_64-with-glibc2.39
+Python: 3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:28:48) [GCC 14.3.0]
+JAX: 0.12.1
+jaxlib: 0.12.1
+NumPy: 2.5.5
+JAX devices: [('gpu', 'cuda:0', 'NVIDIA GeForce RTX 4090')]
+matplotlib: 3.11.2
+PyYAML: 6.0.4
+pytest: 9.2.0
+optax: not installed
+flax: not installed
+origin (fetch): https://github.com/taratt/LookaheadPlato.git
+origin (push): https://github.com/taratt/LookaheadPlato.git
+HEAD: 071ca1a1c7919a6608f7df27bdefc5286a9a67ed
+071ca1a1c7919a6608f7df27bdefc5286a9a67ed is an ancestor of HEAD: true

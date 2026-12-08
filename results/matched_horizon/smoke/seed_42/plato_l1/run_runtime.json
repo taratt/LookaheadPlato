@@ -1,0 +1,9 @@
+{
+  "arm": "plato_l1",
+  "budgets": [
+    1000,
+    2000
+  ],
+  "runtime_seconds": 209.95414600893855,
+  "seed": 42
+}
